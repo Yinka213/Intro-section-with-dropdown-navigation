@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro section with dropdown navigation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="./intro-section-with-dropdown-navigation-main/images/favicon-32x32.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        body {
+            padding-top: 85px;
+        }
+         .font-inter{
+            font-family: "Epilogue", sans-serif;
+        }
+        .nav-link .arrow-up {
+            display: none;
+        }
+        .nav-link[aria-expanded="true"] .arrow-down {
+            display: none;
+        }
+
+        .nav-link[aria-expanded="true"] .arrow-up {
+            display: inline-block;
+        }
+        h1 {
+            font-size: 2.2rem;
+        }
+        @media (min-width: 992px) {
+            h1 {
+                font-size: 5rem;
+                width: 78%;
+            }
+        }
+        .w-lg-60 {
+            width: 100%;
+        }
+        @media (min-width: 992px) {
+            .w-lg-60 {
+                font-size: 1.2rem;
+                width: 70%;
+            }
+        }
+    </style>
+</head>
+
+<body class="font-inter bg-body-tertiary d-block">
+    
+
+    <nav class="navbar bg-body-tertiary navbar-expand-lg fixed-top py-3">
+
+        <div class="container" style="max-width: 1400px;">
+            <a class="navbar-brand" href="#">
+                <img src="./intro-section-with-dropdown-navigation-main/images/logo.svg" alt="Logo">
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <img src="./intro-section-with-dropdown-navigation-main/images/icon-menu.svg" alt="Open">
+            </button>
+
+
+            <div class="offcanvas offcanvas-end px-2 py-2" style="width: 65%;" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header d-flex justify-content-end align-items-end d-lg-none">
+                    <button class="border-0" type="button" data-bs-dismiss="offcanvas" aria-label="Close">
+                        <img src="./intro-section-with-dropdown-navigation-main/images/icon-close-menu.svg" alt="Close">
+                    </button>
+                </div>
+
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav flex-grow-1 ps-lg-5 gap-lg-5">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link d-flex align-items-center gap-2" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Features
+                                    <img class="arrow-down" src="./intro-section-with-dropdown-navigation-main/images/icon-arrow-down.svg" alt="Arrow Down">
+                                    <img class="arrow-up" src="./intro-section-with-dropdown-navigation-main/images/icon-arrow-up.svg" alt="Arrow Up">
+                            </a>
+                            <ul class="border-0 dropdown-menu px-4 py-3">
+                                <li class="mb-2">
+                                    <a class="dropdown-item d-flex gap-3 align-items-center" href="#"><img src="./intro-section-with-dropdown-navigation-main/images/icon-todo.svg" alt="Todo List"><span>Todo List</span></a>                        
+                                </li>
+                                <li class="mb-2">
+                                    <a class="dropdown-item d-flex gap-3 align-items-center" href="#"><img src="./intro-section-with-dropdown-navigation-main/images/icon-calendar.svg" alt="Calendar"><span>Calendar</span></a>                        
+                                </li>
+                                <li class="mb-2">
+                                    <a class="dropdown-item d-flex gap-3 align-items-center" href="#"><img src="./intro-section-with-dropdown-navigation-main/images/icon-reminders.svg" alt="Reminders"><span>Reminders</span></a>                        
+                                </li>
+                                <li>
+                                    <a class="dropdown-item d-flex gap-3 align-items-center" href="#"><img src="./intro-section-with-dropdown-navigation-main/images/icon-planning.svg" alt="Planning"><span>Planning</span></a>                        
+                                </li>
+                            </ul>
+
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link d-flex align-items-center gap-2" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Company
+                                <img class="arrow-down" src="./intro-section-with-dropdown-navigation-main/images/icon-arrow-down.svg" alt="Arrow Down">
+                                <img class="arrow-up" src="./intro-section-with-dropdown-navigation-main/images/icon-arrow-up.svg" alt="Arrow Up">
+                            </a>
+                            <ul class="border-0 dropdown-menu px-4 py-3">
+                                <li class="mb-2"><a class="dropdown-item" href="#">History</a></li>
+                                <li class="mb-2"><a class="dropdown-item" href="#">Our Team</a></li>
+                                <li><a class="dropdown-item" href="#">Blog</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Careers</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About</a>
+                        </li>
+                    </ul>
+                    <div class="d-block d-lg-flex gap-3 mt-2 mt-lg-0">
+                        <button class="btn btn-outline w-100 w-lg-auto" type="submit">Login</button>
+                        <button class="btn btn-outline-dark w-100 w-lg-auto" type="submit">Register</button>
+                    </div>
+
+                </div>
+
+            
+            </div>
+
+
+        </div>
+
+    </nav>
+
+    <div class="container m-auto mt-0 mt-lg-2">
+
+        <!-- Flex container -->
+            <div class="d-lg-flex flex-lg-row-reverse align-items-center justify-content-between gap-4">
+
+                <!-- IMAGE COLUMN -->
+                <div class="text-center">
+                    <!-- Mobile image -->
+                    <img src="./intro-section-with-dropdown-navigation-main/images/image-hero-mobile.png"
+                        alt="Mobile image"
+                        class="img-fluid d-block d-lg-none">
+
+                    <!-- Desktop image -->
+                    <img src="./intro-section-with-dropdown-navigation-main/images/image-hero-desktop.png"
+                        alt="Desktop image"
+                        class="img-fluid d-none d-lg-block" style="width: 1000px; height: 600px;">
+                </div>
+
+                <!-- TEXT COLUMN -->
+                <div class="text-center text-lg-start d-flex gap-3 flex-column mt-5">
+                    <h1 class="fw-bolder">Make remote work</h1>
+                    <p class="fw-semibold w-lg-60" style="color: #696969;">
+                        Get your team in sync, no matter your location. Streamline processes, create team rituals, and watch productivity soar.
+                    </p>
+
+                    <button type="button" class="btn btn-dark px-4 py-2 align-self-center align-self-lg-start">Learn More</button>
+
+                    <div class="d-flex justify-content-center justify-content-lg-start gap-4 mt-4 mt-lg-5">
+                        <img src="./intro-section-with-dropdown-navigation-main/images/client-databiz.svg" alt="databiz" class="w-auto" style="min-width: 65px;">
+                        <img src="./intro-section-with-dropdown-navigation-main/images/client-audiophile.svg" alt="audiophile" class="w-auto" style="min-width: 65px;">
+                        <img src="./intro-section-with-dropdown-navigation-main/images/client-meet.svg" alt="meet" class="w-auto" style="min-width: 65px;">
+                        <img src="./intro-section-with-dropdown-navigation-main/images/client-maker.svg" alt="maker" class="w-auto" style="min-width: 65px;">
+                    </div>
+                </div>
+
+            </div>
+
+    </div>
+
+    
+
+</body>
+</html>
